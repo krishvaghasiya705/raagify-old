@@ -1,0 +1,35 @@
+{
+  "name": "raagify",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/slash/deploy-commands.js",
+    "setup": "node setup.js",
+    "test-search": "node -e \"import('./src/utils/searchTest.js').then(m => m.testSearchMethods(process.argv[1] || 'never gonna give you up'))\"",
+    "test-performance": "node src/utils/performance-test.js",
+    "test-single": "node -e \"import('./src/utils/performance-test.js').then(m => m.testSearchPerformance(process.argv[2] || 'never gonna give you up'))\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.18.0",
+    "@distube/ytdl-core": "^4.16.12",
+    "@snazzah/davey": "^0.1.8",
+    "discord.js": "^14.25.1",
+    "distube": "^5.1.1",
+    "dotenv": "^17.2.3",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.7.15",
+    "node-fetch": "^3.3.2",
+    "opusscript": "^0.0.8",
+    "sodium-native": "^5.0.10",
+    "tweetnacl": "^1.0.3",
+    "yt-dlp-exec": "^1.0.2"
+  },
+  "devDependencies": {
+    "node-gyp": "^12.1.0"
+  }
+}
